@@ -11,6 +11,7 @@ name: SetFlow CI / CD
       - 'stage-*'
       - 'audit/*'
       - 'ci/*'
+      - 'fix/*'
     tags: ["v*"]
   pull_request:
     branches:
@@ -18,6 +19,7 @@ name: SetFlow CI / CD
       - master
       - 'stage-*'
       - 'ci/*'
+      - 'fix/*'
   workflow_dispatch:
 
 permissions:
